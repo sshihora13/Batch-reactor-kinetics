@@ -87,7 +87,7 @@ The experiment studied the **hydrolysis of acetic anhydride** in an isothermal b
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/batch-reactor-kinetics.git
+git clone https://github.com/sshihora13/batch-reactor-kinetics.git
 cd batch-reactor-kinetics
 ```
 
@@ -183,7 +183,7 @@ ln(k) = -EA/R · (1/T) + ln(k∞)
 
 **Satyambhai Shihora**  
 Chemical Engineering Student — Otto von Guericke Universität Magdeburg  
-[LinkedIn](https://linkedin.com/in/your-profile)
+[LinkedIn]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/satyamshihora/))
 
 ---
 
